@@ -63,7 +63,7 @@ http://185.121.1.163:8083/DomKino/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="3357" tvg-logo="https://ommtv.github.io/logos/tv/3357.png", Мосфильм. Золотая коллекция
 
 #EXTINF:-1 tvg-id="2447" tvg-logo="https://ommtv.github.io/logos/tv/2447.png", Победа
-https://streaming.thestream.cyou/live/43.m3u8
+https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
 
 #EXTINF:-1 tvg-id="6241" tvg-logo="https://ommtv.github.io/logos/tv/6241.png", Start Air
 
