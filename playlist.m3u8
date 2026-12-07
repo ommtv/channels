@@ -50,6 +50,7 @@ http://185.121.1.163:8083/TV1000RusskoeKino/tracks-a1/mono.m3u8
 #EXTINF:-1 tvg-id="566" tvg-logo="https://ommtv.github.io/logos/tv/566.png", Кинопремьера
 
 #EXTINF:-1 tvg-id="834" tvg-logo="https://ommtv.github.io/logos/tv/834.png", Дом кино
+http://185.121.1.163:8083/DomKino/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="2020" tvg-logo="https://ommtv.github.io/logos/tv/2020.png", Дом кино Премиум
 
