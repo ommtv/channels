@@ -43,35 +43,40 @@ https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
 https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 
 #EXTINF:-1 tvg-id="267" tvg-logo="https://ommtv.github.io/logos/tv/267.png", Viju TV1000 Русское
-http://185.121.1.163:8083/TV1000RusskoeKino/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="485" tvg-logo="https://ommtv.github.io/logos/tv/485.png", Наше новое кино
-http://185.121.1.163:8083/NasheNovoeKino/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/nashe_novoe_kino/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="566" tvg-logo="https://ommtv.github.io/logos/tv/566.png", Кинопремьера
-http://185.121.1.163:8083/Kinopremyera/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="834" tvg-logo="https://ommtv.github.io/logos/tv/834.png", Дом кино
-http://185.121.1.163:8083/DomKino/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/dom_kino/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="2020" tvg-logo="https://ommtv.github.io/logos/tv/2020.png", Дом кино Премиум
+https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="1620" tvg-logo="https://ommtv.github.io/logos/tv/1620.png", Комедия
 
+
 #EXTINF:-1 tvg-id="821" tvg-logo="https://ommtv.github.io/logos/tv/821.png", Кинокомедия
+https://fs.uplink.kz/kinokomedia/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="53" tvg-logo="https://ommtv.github.io/logos/tv/53.png", Русский иллюзион
+https://fs.uplink.kz/russkiy_illusion/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="3357" tvg-logo="https://ommtv.github.io/logos/tv/3357.png", Мосфильм. Золотая коллекция
-http://185.121.1.163:8083/Mosfilm/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/mosfilm/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="2447" tvg-logo="https://ommtv.github.io/logos/tv/2447.png", Победа
-https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
+https://fs.uplink.kz/pobeda/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="6241" tvg-logo="https://ommtv.github.io/logos/tv/6241.png", Start Air
+https://fs.uplink.kz/start_air/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="309" tvg-logo="https://ommtv.github.io/logos/tv/309.png", ТВ 21
-http://85.117.61.84/tv21/tracks-v1a1/mono.m3u8
+https://fs.uplink.kz/tvxxi/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 group-title="Спокойное радио" tvg-logo="https://ommtv.github.io/logos/radio/radio7-love.png", Радио 7 на семи холмах. Музыка любви
 https://radio7.hostingradio.ru:8040/radio7_love64.aacp
