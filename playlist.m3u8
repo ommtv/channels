@@ -29,13 +29,18 @@ https://fs.uplink.kz/istoriya/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="367" tvg-logo="https://ommtv.github.io/logos/tv/367.png", Зоопарк
 
+
 #EXTINF:-1 tvg-id="2498" tvg-logo="https://ommtv.github.io/logos/tv/2498.png", В мире животных
+
 
 #EXTINF:-1 tvg-id="2432" tvg-logo="https://ommtv.github.io/logos/tv/2432.png", Живая планета
 
+
 #EXTINF:-1 tvg-id="2463" tvg-logo="https://ommtv.github.io/logos/tv/2463.png", Загородный
 
+
 #EXTINF:-1 tvg-id="434" tvg-logo="https://ommtv.github.io/logos/tv/434.png", Усадьба
+
 
 #EXTINF:-1 tvg-id="2298" tvg-logo="https://ommtv.github.io/logos/tv/2298.png", Загородная жизнь
 https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
@@ -59,6 +64,7 @@ https://fs.uplink.kz/dom_kino/mono.m3u8?token=WotRT*H!
 https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="1620" tvg-logo="https://ommtv.github.io/logos/tv/1620.png", Комедия
+
 
 #EXTINF:-1 tvg-id="821" tvg-logo="https://ommtv.github.io/logos/tv/821.png", Кинокомедия
 https://fs.uplink.kz/kinokomedia/mono.m3u8?token=WotRT*H!
