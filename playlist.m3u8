@@ -25,6 +25,7 @@ https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ZVEZDA_EKT/variant.m3u8
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NTAG/variant.m3u8
 
 #EXTINF:-1 tvg-id="1036" tvg-logo="https://ommtv.github.io/logos/tv/1036.png", История
+https://fs.uplink.kz/istoriya/mono.m3u8?token=WotRT*H!
 
 #EXTINF:-1 tvg-id="367" tvg-logo="https://ommtv.github.io/logos/tv/367.png", Зоопарк
 
